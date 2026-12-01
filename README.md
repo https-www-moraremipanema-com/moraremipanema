@@ -12,7 +12,7 @@ Site de venda direta do apartamento de 300 m² em Ipanema.
 
 ## Como publicar
 
-Com o Worker `moraremipanema-site` ligado a este repositório no painel da Cloudflare,
+Com o Worker `dezembro` ligado a este repositório no painel da Cloudflare,
 cada merge na `main` publica o site automaticamente.
 
 ## Como mudar algo

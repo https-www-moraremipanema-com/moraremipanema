@@ -3,7 +3,7 @@
   // O domínio é ligado no painel da Cloudflare (Settings → Domains & Routes),
   // e não aqui, para que nenhum deploy assuma o domínio por engano.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "moraremipanema-site",
+  "name": "dezembro",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": true,
