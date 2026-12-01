@@ -1,8 +1,0 @@
-# Mantido da versão anterior do site (domínio sem www -> www)
-https://moraremipanema.com/* https://www.moraremipanema.com/:splat 301
-
-# Galeria oficial = seção da home (https://www.moraremipanema.com/#galeria)
-/galeria   /#galeria   301
-/gallery   /#galeria   301
-/galeria/  /#galeria   301
-/gallery/  /#galeria   301

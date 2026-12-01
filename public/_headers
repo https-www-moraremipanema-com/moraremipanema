@@ -1,0 +1,8 @@
+/fotos/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/BingSiteAuth.xml
+  Content-Type: application/xml; charset=utf-8
