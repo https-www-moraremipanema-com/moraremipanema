@@ -12,8 +12,8 @@ Site de venda direta do apartamento de 300 m² em Ipanema.
 
 ## Como publicar
 
-Com o Worker `dezembro` ligado a este repositório no painel da Cloudflare,
-cada merge na `main` publica o site automaticamente.
+O GitHub Actions (`.github/workflows/publicar.yml`) publica no Worker `dezembro`
+a cada merge na `main`. Requer o segredo `CLOUDFLARE_API_TOKEN` no repositório.
 
 ## Como mudar algo
 
