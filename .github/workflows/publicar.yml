@@ -1,0 +1,25 @@
+# Publica o site (pasta public/) na Cloudflare sempre que a main muda.
+# Requer o segredo CLOUDFLARE_API_TOKEN em Settings → Secrets and variables → Actions.
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publicar-site
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar na Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 788c1f0e0cc938e69f09af7d772229d9
+          command: deploy
