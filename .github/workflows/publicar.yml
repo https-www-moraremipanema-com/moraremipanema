@@ -28,7 +28,8 @@ jobs:
           command: deploy
 
       # Avisa Bing (e Yandex, Naver, Seznam) das páginas alteradas via IndexNow.
-      # Push: só as páginas de public/ que mudaram. Execução manual, ou mudança
+      # Push: só as páginas de public/ que mudaram. Execução manual: todas as páginas,
+      # inclusive as com noindex. Mudança
       # neste arquivo/no sitemap: todas as URLs do sitemap. Nunca falha o deploy.
       - name: Avisar buscadores (IndexNow)
         continue-on-error: true
@@ -44,7 +45,14 @@ jobs:
           base = f"https://{HOST}"
           todas = re.findall(r"<loc>(.*?)</loc>", open("public/sitemap.xml").read())
           antes, depois = os.environ.get("ANTES", ""), os.environ["DEPOIS"]
-          if os.environ["EVENTO"] != "push" or not antes or set(antes) == {"0"}:
+          if os.environ["EVENTO"] != "push":
+              # Execução manual: todas as páginas, inclusive as que têm noindex,
+              # para os buscadores revisitarem e tirarem essas do índice.
+              import glob
+              urls = [base + "/" if n == "index" else f"{base}/{n}"
+                      for n in (os.path.basename(f)[:-5] for f in glob.glob("public/*.html"))
+                      if n != "404"]
+          elif not antes or set(antes) == {"0"}:
               urls = todas
           else:
               mudou = subprocess.run(["git", "diff", "--name-only", antes, depois],
