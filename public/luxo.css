@@ -1,0 +1,48 @@
+/* Visual compartilhado das páginas internas (dourado champanhe + grafite) */
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/cormorant-garamond.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:300 600;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+:root{--gold:#C2A06A;--gold-l:#E3CB9C;--gold-d:#8A6A36;--dark:#14171A;--paper:#FBFAF7;--line:#E9E4DA;--body:#4a463f}
+body{margin:0;background:var(--paper);color:#1c1b19;font-family:"Inter",system-ui,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
+body>main{display:block;max-width:820px;margin:0 auto;padding:48px 24px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:.005em}
+h1{font-size:clamp(2.3rem,5.4vw,3.3rem)}
+h1::after{content:"";display:block;width:64px;height:2px;background:var(--gold);margin-top:18px}
+h2{font-size:clamp(1.65rem,3.2vw,2.15rem);margin-top:1.6em}
+h3{font-size:1.4rem}
+a{color:var(--gold-d)}
+article{background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:2px}
+article>p:first-child{font-size:.7rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-d)}
+main>p:first-child a,main>nav:first-child a{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+table th{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+/* Barra superior */
+.lx-top{position:sticky;top:0;z-index:50;background:rgba(20,23,26,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(194,160,106,.35)}
+.lx-top>div{max-width:1080px;margin:0 auto;padding:0 24px;height:62px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.lx-brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;letter-spacing:.04em;color:#fff!important;text-decoration:none;white-space:nowrap}
+.lx-brand small{font-family:"Inter",sans-serif;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-l);margin-left:10px}
+.lx-nav{display:flex;align-items:center;gap:24px}
+.lx-nav a:not(.lx-btn){color:rgba(255,255,255,.85);text-decoration:none;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+.lx-nav a:not(.lx-btn):hover,.lx-nav a.active{color:var(--gold-l)}
+.lx-btn{background:var(--gold);color:var(--dark)!important;text-decoration:none;font:600 .66rem/1 "Inter",sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:12px 16px;border-radius:2px;white-space:nowrap}
+.lx-btn:hover{background:var(--gold-l)}
+@media (max-width:700px){.lx-nav a:not(.lx-btn){display:none}.lx-brand small{display:none}.lx-brand{font-size:1.15rem}.lx-top>div{padding:0 16px}}
+/* Card do anúncio */
+.mi-anuncio{font-family:"Inter",sans-serif!important}
+.mi-anuncio>div{background:var(--dark)!important;border:0!important;border-top:2px solid var(--gold)!important;border-radius:2px}
+.mi-anuncio p{color:rgba(255,255,255,.72)!important}
+.mi-anuncio p:first-child{color:var(--gold-l)!important;font-weight:600}
+.mi-anuncio p:nth-of-type(2){color:#fff!important;font-family:"Cormorant Garamond",Georgia,serif!important;font-size:1.65rem!important}
+.mi-anuncio strong{color:var(--gold-l)}
+.mi-anuncio a[data-whatsapp-card]{background:var(--gold)!important;color:var(--dark)!important;font-weight:600}
+.mi-anuncio div>a:last-child{color:var(--gold-l)!important}
+/* Links internos e chamada final */
+.mi-links{font-family:"Inter",sans-serif!important;border-top-color:var(--line)!important}
+.mi-links a{color:var(--gold-d)}
+.mi-links h3{font-family:"Inter",sans-serif!important;color:var(--gold-d)!important}
+.mi-cta{background:var(--dark)!important;border-left:3px solid var(--gold);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem!important}
+.mi-cta span{font-family:"Inter",sans-serif;color:var(--gold-l);opacity:1!important;font-size:.85rem!important}
+/* Página de vídeos */
+body.lx-videos{background:var(--dark);color:#fff}
+.lx-videos .page-title{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2rem,4.2vw,3rem)}
+.lx-videos .page-title::after{margin:16px auto 0}
+.lx-videos .section-label{color:var(--gold-l);font-size:.7rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase}
+.lx-videos .reel-wrapper,.lx-videos .tour-wrapper{border-radius:2px;box-shadow:0 0 0 1px rgba(194,160,106,.35)}
