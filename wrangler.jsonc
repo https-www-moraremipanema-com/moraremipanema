@@ -1,0 +1,29 @@
+{
+  // Site estático do moraremipanema.com, publicado como Worker com arquivos estáticos.
+  // O domínio é ligado no painel da Cloudflare (Settings → Domains & Routes),
+  // e não aqui, para que nenhum deploy assuma o domínio por engano.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dezembro",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  // Registros de acesso ativados no painel; ficam aqui para o deploy não desligá-los.
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": false,
+      "head_sampling_rate": 1,
+      "persist": true
+    }
+  }
+}
