@@ -39,4 +39,5 @@
 - [Rua Visconde de Pirajá](https://www.moraremipanema.com/rua-visconde-de-piraja-ipanema)
 - [Rua Garcia d'Ávila](https://www.moraremipanema.com/rua-garcia-davila-ipanema)
 - [Rua Teixeira de Melo](https://www.moraremipanema.com/rua-teixeira-de-melo-ipanema)
+- [Rua Gomes Carneiro](https://www.moraremipanema.com/rua-gomes-carneiro-ipanema)
 - [Praça General Osório](https://www.moraremipanema.com/praca-general-osorio-ipanema)
