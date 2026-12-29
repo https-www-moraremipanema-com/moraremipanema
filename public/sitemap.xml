@@ -1,13 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.moraremipanema.com/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/videos</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/morar-em-ipanema</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/comprar-apartamento-em-ipanema</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/apartamento-ipanema-para-quem-mora-em-sao-paulo</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/apartamento-andar-inteiro-ipanema</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/apartamento-mobiliado-a-venda-ipanema</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/apartamento-alto-padrao-ipanema</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/apartamento-vista-mar-ipanema</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.moraremipanema.com/apartamento-perto-praia-ipanema</loc><lastmod>2026-12-09</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.moraremipanema.com/</loc><lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.moraremipanema.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moraremipanema.com/en/apartment-for-sale-ipanema"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moraremipanema.com/"/>
+  </url>
+  <url><loc>https://www.moraremipanema.com/en/apartment-for-sale-ipanema</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.moraremipanema.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moraremipanema.com/en/apartment-for-sale-ipanema"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moraremipanema.com/"/>
+  </url>
+  <url><loc>https://www.moraremipanema.com/tour-apartamento-ipanema</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.moraremipanema.com/videos</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.moraremipanema.com/morar-em-ipanema</loc></url>
+  <url><loc>https://www.moraremipanema.com/comprar-apartamento-em-ipanema</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.moraremipanema.com/apartamento-ipanema-para-quem-mora-em-sao-paulo</loc></url>
+  <url><loc>https://www.moraremipanema.com/apartamento-andar-inteiro-ipanema</loc></url>
+  <url><loc>https://www.moraremipanema.com/apartamento-mobiliado-a-venda-ipanema</loc></url>
+  <url><loc>https://www.moraremipanema.com/apartamento-alto-padrao-ipanema</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.moraremipanema.com/apartamento-vista-mar-ipanema</loc></url>
+  <url><loc>https://www.moraremipanema.com/apartamento-perto-praia-ipanema</loc></url>
+  <url><loc>https://www.moraremipanema.com/politica-de-privacidade</loc></url>
 </urlset>
